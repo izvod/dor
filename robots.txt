@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://izvod.github.io/dor/sitemap.xml
